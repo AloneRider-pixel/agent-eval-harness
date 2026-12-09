@@ -2,7 +2,7 @@
 import pytest
 
 from app import agents, store
-from app.harness import AgentResult, Task, estimate_cost, run_eval, score
+from app.harness import Task, estimate_cost, run_eval, score
 
 
 def test_score_keyword_matching():

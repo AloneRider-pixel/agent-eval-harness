@@ -42,7 +42,7 @@ def test_compare_ignores_unlisted_metrics_and_missing_values():
 
 
 def test_record_writes_baseline_with_disclosure_metadata(tmp_path):
-    b = record("scripted", None, None, root=tmp_path)
+    record("scripted", None, None, root=tmp_path)
     path = baseline_path("scripted", None, tmp_path)
     assert path.exists()
     saved = json.loads(path.read_text())

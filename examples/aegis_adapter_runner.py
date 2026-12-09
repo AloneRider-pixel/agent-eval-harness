@@ -17,7 +17,6 @@ import asyncio
 import json
 import logging
 import sys
-from pathlib import Path
 
 sys.path.insert(0, sys.argv[1])  # the aegis backend tree
 from app.ai.agent.graph import build_investigation_graph  # noqa: E402
