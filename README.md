@@ -110,7 +110,7 @@ uvicorn app.main:app --reload
 
 ```bash
 python demo.py    # evaluates the scripted agent on 3 tasks, persists to a real Postgres
-pytest tests -q   # 6 tests incl. real-Postgres store roundtrip and API
+pytest tests -q   # 46 tests across six files, incl. real-Postgres store roundtrip and API
 ```
 
 Verified locally: scripted agent scores 2/3 on the builtin set (success_rate 0.6667),
